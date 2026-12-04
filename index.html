@@ -322,7 +322,7 @@
 
   .compare-grid{
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
     align-items: center;
     margin-top: 20px;
@@ -472,6 +472,18 @@
   }
 
   /* =========================
+     PROJECT 6 / FINAL PROJECT
+  ========================= */
+
+  .project-six{ background: var(--paper); border-bottom: 8px solid var(--burgundy); }
+  .project-six .project{ padding-top: 80px; }
+  .three-grid{ grid-template-columns: repeat(3, 1fr); }
+
+  @media (max-width: 640px){
+    .three-grid{ grid-template-columns: 1fr; }
+  }
+
+  /* =========================
      MOBILE
   ========================= */
 
@@ -540,6 +552,10 @@
 
     <a class="cta" href="#project-5">
       Project 5 &mdash; Domino Reveal &rarr;
+    </a>
+
+    <a class="cta" href="#project-6">
+      Final Project &mdash; Letter to the North Pole &rarr;
     </a>
 
   </div>
@@ -2155,6 +2171,420 @@ choice = cmds.confirmDialog(title='Domino Reveal', message='Render or playblast?
 </section>
 
 <!-- =========================================================
+     PROJECT DIVIDER 5 / 6
+========================================================= -->
+
+<div class="project-divider">
+
+  <span>Project 5 &nbsp;&middot;&nbsp; Domino Reveal</span>
+  &nbsp;&mdash;&nbsp;
+  <span>Final Project &nbsp;&middot;&nbsp; Letter to the North Pole</span>
+
+</div>
+
+<!-- =========================================================
+     PROJECT 6 / FINAL PROJECT
+========================================================= -->
+
+<section class="project-six" id="project-6">
+
+  <main class="project wrap">
+
+    <p class="project__kicker">
+      Computer Animation &middot; Final Project
+    </p>
+
+    <h2>Final Project &ndash; Letter to the North Pole</h2>
+
+    <div class="byline">
+
+      <div>
+        <span>Name</span>
+        Allyson Morris
+      </div>
+
+      <div>
+        <span>Date</span>
+        12/15/2026
+      </div>
+
+      <div>
+        <span>Project</span>
+        Letter to the North Pole
+      </div>
+
+    </div>
+
+    <!-- ANIMATION PROCESS -->
+
+    <section class="block">
+
+      <h3>Animation Process</h3>
+
+      <div class="prose">
+        <p>
+          This animation was planned out using storyboards in Canva. From
+          there, in Maya, I built the hedgehog, the street, and the props
+          either by hand or using Python scripts in the Script Editor. This
+          made it easy to adjust shapes, colors, and keyframes, as well as
+          quickly rebuild the scene as needed. I keyframed the animation with
+          a single camera that cuts between shots, and I used scaleKey to
+          stretch the timing of parts of the animation. For the styling, I
+          used Arnold Standard Surface materials for the felt, snow, and
+          painted wood. I first rendered in Arnold, but each frame took about
+          ten minutes, which was too slow for the full film. Instead, I
+          rendered the final frames in Maya Hardware 2.0, rebalancing the
+          lights for that renderer and using its fog for the warm, hazy glow
+          around the lamppost. Finally, I edited the frames together with
+          music in DaVinci Resolve and exported the final video.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ANIMATION DESCRIPTION -->
+
+    <section class="block">
+
+      <h3>Animation Description</h3>
+
+      <div class="prose">
+        <p>
+          On Christmas Eve, a small hedgehog walks up to a pillar box to post
+          his letter to the North Pole, but the slot is far out of reach.
+          First he stands on tiptoe and is still too short. Next he rolls a
+          snowball over and climbs on top, but it rolls out from under him.
+          Then he stacks a tower of presents in front of the box and hops
+          up, but the tower wobbles and falls.
+        </p>
+        <p>
+          He spots a ladder leaning on the lamppost, carries it over, climbs
+          up, and finally posts the letter. When he gets back down, he hears
+          bells and looks up to see Santa&rsquo;s sleigh crossing the moon.
+          Content, he walks home in the snow.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- STORYBOARD -->
+
+    <section class="block">
+
+      <h3>Storyboard</h3>
+
+      <div class="image-grid">
+
+        <div>
+          <div class="image-placeholder">
+            <img src="1.jpg"
+              alt="Storyboard panel 1: the porcupine with his letter beside the tall red pillar box">
+          </div>
+          <p class="image-label">1. A porcupine wants to mail his letter, but notices the mail slot is too high for him to reach.</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="2.jpg"
+              alt="Storyboard panel 2: the porcupine standing on a snowball in front of the pillar box">
+          </div>
+          <p class="image-label">2. He builds a snowball, climbs upon it, and is still too short to reach the mail slot.</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="3.jpg"
+              alt="Storyboard panel 3: the porcupine on a stack of presents in front of the pillar box">
+          </div>
+          <p class="image-label">3. He carries over a stack of presents and attempts to stand on them. Still, he is too short to reach.</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="4.jpg"
+              alt="Storyboard panel 4: the porcupine beside the pillar box with the ladder leaning on the lamp post">
+          </div>
+          <p class="image-label">4. He finally remembers there is a ladder leaning against the lamp post.</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="5.jpg"
+              alt="Storyboard panel 5: the porcupine on the ladder at the pillar box slot">
+          </div>
+          <p class="image-label">5. Climbing the ladder, he can now reach the mail slot.</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="6.jpg"
+              alt="Storyboard panel 6: Santa&rsquo;s sleigh flying across the full moon above the houses">
+          </div>
+          <p class="image-label">6. Satisfied, he climbs down and looks up at the sky. He spies Santa flying over the moon.</p>
+        </div>
+
+      </div>
+
+      <p class="source-credit">
+        <a href="https://canva.link/e6hvyqwznkqu5yc"
+          target="_blank" rel="noopener">View storyboard on Canva</a>
+      </p>
+
+    </section>
+
+    <!-- THREE FRAMES -->
+
+    <section class="block">
+
+      <h3>Frames from the Animation</h3>
+
+      <div class="image-grid even-grid three-grid">
+
+        <div>
+          <div class="image-placeholder">
+            <img src="standing on snowball.jpg" alt="The hedgehog standing on the snowball">
+          </div>
+          <p class="image-label">The snowball attempt</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="putting in mail.jpg" alt="The hedgehog posting the letter from the ladder">
+          </div>
+          <p class="image-label">Posting the letter</p>
+        </div>
+
+        <div>
+          <div class="image-placeholder">
+            <img src="santa.jpg" alt="Santa's sleigh crossing the moon">
+          </div>
+          <p class="image-label">Santa&rsquo;s sleigh</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PLAYBLAST -->
+
+    <section class="block">
+
+      <h3>Playblast</h3>
+
+      <div class="frame">
+        <video controls preload="metadata"
+          src="Timeline 1.mov" type="video/mp4"></video>
+      </div>
+
+      <p class="frame-cap">
+        Playblast of the final animation.
+      </p>
+
+    </section>
+
+    <!-- RENDERED ANIMATION -->
+
+    <section class="block">
+
+      <h3>Rendered Animation</h3>
+
+      <div class="frame">
+        <video controls preload="metadata"
+          src="final render.mov" type="video/mp4"></video>
+      </div>
+
+      <p class="frame-cap">
+        Final animation rendered in Maya Hardware 2.0.
+      </p>
+
+      <p class="source-credit">
+        Music: &ldquo;Dance of the Sugar Plum Fairy&rdquo; (Tchaikovsky), performed by
+        <a href="https://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler/Dance_of_the_Sugar_Plum_Fairy"
+          target="_blank" rel="noopener">Kevin MacLeod</a>, available on the
+        Free Music Archive (CC BY 4.0).
+      </p>
+
+    </section>
+
+    <!-- AI PART (CS 517 required / CS 417 extra credit) -->
+
+    <section class="block">
+
+      <h3>AI Animation (CS 517 / CS 417 Extra Credit)</h3>
+
+      <div class="compare-grid">
+        <div>
+          <img src="penguin render.jpg" alt="Final rendered image of the penguin">
+          <p class="image-label">Final rendered penguin (Arnold)</p>
+        </div>
+        <div>
+          <video controls preload="metadata" style="width:100%; max-width:100%; display:block; border:1px solid var(--ink);"
+            src="penguin_playblast.mp4" type="video/mp4"></video>
+          <p class="image-label">Final 20-second animation</p>
+        </div>
+      </div>
+
+      <h3>Prompt History</h3>
+
+      <div class="compare-grid">
+        <div>
+          <img src="original penguin image.webp" alt="Original rendered image of the penguin">
+          <p class="image-label">Image given with Prompt 1</p>
+        </div>
+        <div class="prose">
+          <p><strong>Prompt 1:</strong> Using this image of a penguin rendered in Maya, create a 20-second animation Python script inspired by John Travolta&rsquo;s dance moves in the movie <em>Saturday Night Fever</em> that will work with Maya.</p>
+        </div>
+      </div>
+
+      <div class="prose">
+        <p><strong>Prompt 2:</strong> Building on this, make the background
+          more reflective of a discoth&egrave;que, including a dance floor,
+          disco balls, and lights.</p>
+      </div>
+
+      <div class="compare-grid">
+        <div>
+          <img src="penguin dancing with lights image.webp" alt="Disco scene with broad triangle lights">
+          <p class="image-label">Triangle lights before Prompt 3</p>
+        </div>
+        <div class="prose">
+          <p><strong>Prompt 3:</strong> Ensure that the background lights actually reflect those of laser lights, by making them solid bars, rather than broad triangles.</p>
+        </div>
+      </div>
+
+      <div class="compare-grid">
+        <div>
+          <img src="laser lights image.webp" alt="Disco scene with jagged laser lights">
+          <p class="image-label">Jagged lights before Prompt 4</p>
+        </div>
+        <div class="prose">
+          <p><strong>Prompt 4:</strong> Make the lights in the background less crooked/jagged. The lines should reflect solid, clean lines.</p>
+        </div>
+      </div>
+
+      <h3>Animation Process</h3>
+
+      <div class="prose">
+        <p>
+          To create this animation, I began by rendering a character in Maya.
+          Originally, the character started simpler, using primitive shapes.
+          Gradually, I made the character more complex and detailed, using
+          Python scripting to simplify the process. Once the character was
+          created, I rendered a single frame in Arnold.
+        </p>
+        <p>
+          I then used the final rendered image of the penguin to prompt
+          Claude Sonnet 5, the free version available to all users.
+          Originally, my prompt requested that the penguin script simply be
+          a 70s disco-inspired 20-second animation, loosely reflecting Tony
+          Manero. From there, the animation expanded to include background
+          elements, such as a disco ball, dance floor, and laser lights. The
+          following prompts aimed to correct the laser light behavior.
+          Finally, the 20-second animation script was finished and
+          implemented in Maya via the Script Editor.
+        </p>
+        <p>
+          <a href="prompt + writeup.pdf" target="_blank" rel="noopener">Prompt history and write-up (PDF)</a>
+        </p>
+      </div>
+
+      <h3>Assignment for Future Students: AI-Assisted Animating</h3>
+
+      <div class="prose">
+        <p>
+          Students model and render a character in Maya, then use a freely
+          available AI system to turn the rendered frame into an animation
+          of at least 20 seconds with interesting movement.
+        </p>
+        <p>
+          <a href="assignment write up.pdf" target="_blank" rel="noopener">Full assignment write-up (PDF)</a>
+        </p>
+      </div>
+
+    </section>
+
+    <!-- SOURCES -->
+
+    <section class="block">
+
+      <h3>Sources</h3>
+
+      <ul class="resource-list">
+
+        <li>
+          <a href="https://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler/Dance_of_the_Sugar_Plum_Fairy"
+            target="_blank" rel="noopener">&ldquo;Dance of the Sugar Plum Fairy&rdquo; &mdash; Kevin MacLeod</a>
+          <p>The music for the animation (Tchaikovsky), available on the Free Music Archive (CC BY 4.0).</p>
+        </li>
+
+        <li>
+          <a href="https://gallery.yopriceville.com/Free-Clipart-Pictures/Christmas-PNG/Santa_with_Sleigh_Silhouette_Transparent_PNG_Clip_Art_Image"
+            target="_blank" rel="noopener">Santa with Sleigh Silhouette &mdash; Yo Priceville Gallery</a>
+          <p>The silhouette of Santa&rsquo;s sleigh and reindeer crossing the moon.</p>
+        </li>
+
+      </ul>
+
+    </section>
+
+    <!-- USEFUL RESOURCES -->
+
+    <section class="block">
+
+      <h3>Useful Resources</h3>
+
+      <ul class="resource-list">
+
+        <li>
+          <a href="https://help.autodesk.com/cloudhelp/2016/ENU/Maya-Tech-Docs/CommandsPython/scaleKey.html"
+            target="_blank" rel="noopener">scaleKey command</a>
+          <p>Stretching the timing of parts of the animation to slow them down.</p>
+        </li>
+
+        <li>
+          <a href="https://help.autodesk.com/cloudhelp/2016/ENU/Maya-Tech-Docs/CommandsPython/playblast.html"
+            target="_blank" rel="noopener">playblast command</a>
+          <p>Making playblasts from a script, including sound and image sequences.</p>
+        </li>
+
+        <li>
+          <a href="https://help.autodesk.com/cloudhelp/2016/ENU/Maya-Tech-Docs/CommandsPython/sound.html"
+            target="_blank" rel="noopener">sound command</a>
+          <p>Adding the music to the Maya timeline.</p>
+        </li>
+
+        <li>
+          <a href="https://help.autodesk.com/cloudhelp/ENU/AR-Core/files/ac-shading/ac-surface-shaders/arnold_user_guide_ac_surface_shaders_ac_standard_surface_html.html"
+            target="_blank" rel="noopener">Arnold Standard Surface</a>
+          <p>The shader used for the felt, enamel, wool, and glowing materials.</p>
+        </li>
+
+        <li>
+          <a href="https://help.autodesk.com/cloudhelp/2024/ENU/AR-Maya/files/am-Arnold_for_Maya_User_Guide/shaders/arnold_for_maya_shaders_am_Volume_Shaders_html.html"
+            target="_blank" rel="noopener">Arnold atmosphere and volume shaders</a>
+          <p>How the atmosphere volume works, used for the warm haze around the lamp.</p>
+        </li>
+
+        <li>
+          <a href="https://3dart.it/en/atmosphere-volume-in-arnold-for-maya-tutorial"
+            target="_blank" rel="noopener">Atmosphere volume in Arnold for Maya (tutorial)</a>
+          <p>A walkthrough of lighting atmospheric haze with spot and area lights.</p>
+        </li>
+
+        <li>
+          <a href="https://www.audacityteam.org/" target="_blank" rel="noopener">Audacity</a>
+          <p>A free audio editor for trimming the music and converting it to WAV.</p>
+        </li>
+
+      </ul>
+
+    </section>
+
+  </main>
+
+</section>
+
+<!-- =========================================================
      FOOTER
 ========================================================= -->
 
@@ -2171,6 +2601,8 @@ choice = cmds.confirmDialog(title='Domino Reveal', message='Render or playblast?
   <a href="#project-4">Project 4</a>
 
   <a href="#project-5">Project 5</a>
+
+  <a href="#project-6">Final Project</a>
 
   <a href="mailto:ammorris02@wm.edu">
     Contact me &mdash; ammorris02@wm.edu
